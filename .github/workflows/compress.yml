@@ -1,0 +1,53 @@
+name: Make upload-size copy
+
+# Metricool accepts YouTube videos up to 500 MB. This re-encodes a rendered
+# final.mp4 to about 2 Mbps (fine for slow-moving stills) with closed 5-second
+# GOPs, and attaches final_youtube.mp4 to the same release.
+on:
+  push:
+    paths:
+      - "compress/*.txt"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag, e.g. 2026-discoveries-r2"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  compress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Pick release
+        id: rel
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          tag="$INPUT_TAG"
+          if [ -z "$tag" ]; then
+            f=$(git diff --name-only HEAD~1 HEAD | grep -E '^compress/[^/]+\.txt$' | head -1)
+            tag=$(head -1 "$f" | tr -cd 'A-Za-z0-9._-')
+          fi
+          [ -n "$tag" ] || { echo "No tag"; exit 1; }
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: Re-encode
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.rel.outputs.tag }}
+        run: |
+          gh release download "$TAG" -p final.mp4 -D in
+          ffmpeg -y -v error -i in/final.mp4 -c:v libx264 -preset medium \
+            -b:v 2000k -maxrate 2600k -bufsize 5200k -g 125 -keyint_min 50 \
+            -pix_fmt yuv420p -c:a copy -movflags +faststart final_youtube.mp4
+          ls -la final_youtube.mp4
+          size=$(stat -c %s final_youtube.mp4)
+          [ "$size" -lt 500000000 ] || { echo "Still over 500 MB"; exit 1; }
+          gh release upload "$TAG" final_youtube.mp4 --clobber
