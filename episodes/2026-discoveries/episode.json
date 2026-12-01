@@ -1,0 +1,895 @@
+{
+ "title": "They Thought It Was Nothing: The 10 Greatest Discoveries of 2026",
+ "tempo": 0.95,
+ "line_gap": 1.2,
+ "story_gap": 3.0,
+ "shot_seconds": 8.0,
+ "fallback": [
+  "archaeological excavation",
+  "ancient ruins sunset",
+  "night sky stars"
+ ],
+ "stories": {
+  "intro": {
+   "kicker": "TIMECRUMBS",
+   "title": "They Thought It Was Nothing",
+   "place": "The greatest discoveries of 2026",
+   "chapter": "They thought it was nothing",
+   "fallback": [
+    "archaeological excavation",
+    "ancient ruins sunset"
+   ]
+  },
+  "s10": {
+   "kicker": "No. 10",
+   "title": "The Temple Under the Bomb Site",
+   "place": "Ponso, Italy",
+   "chapter": "10. The temple under the bomb site",
+   "fallback": [
+    "Veneto countryside",
+    "Roman temple ruins Italy",
+    "Este Veneto"
+   ]
+  },
+  "s09": {
+   "kicker": "No. 9",
+   "title": "The King's Stone at the Shamash Gate",
+   "place": "Nineveh, Iraq",
+   "chapter": "9. The king's stone at the Shamash Gate",
+   "fallback": [
+    "Nineveh",
+    "Assyrian relief",
+    "Ashurbanipal"
+   ]
+  },
+  "s08": {
+   "kicker": "No. 8",
+   "title": "The Coffin That Fell From the Cliff",
+   "place": "Bagicz, Poland",
+   "chapter": "8. The coffin that fell from the cliff",
+   "fallback": [
+    "Baltic Sea coast Poland",
+    "Bronze Age log coffin",
+    "Baltic cliff"
+   ]
+  },
+  "s07": {
+   "kicker": "No. 7",
+   "title": "The Oldest Ship in the World?",
+   "place": "Kekova, Turkey",
+   "chapter": "7. The oldest ship in the world?",
+   "fallback": [
+    "Kekova",
+    "underwater archaeology amphorae",
+    "Lycia coast"
+   ]
+  },
+  "s06": {
+   "kicker": "No. 6",
+   "title": "The Rattle That Still Rattles",
+   "place": "Constanța, Romania",
+   "chapter": "6. The rattle that still rattles",
+   "fallback": [
+    "Constanța",
+    "Roman toy",
+    "Roman sarcophagus"
+   ]
+  },
+  "s05": {
+   "kicker": "No. 5",
+   "title": "The Princesses Who Could Shoot",
+   "place": "Dahshur, Egypt",
+   "chapter": "5. The princesses who could shoot",
+   "fallback": [
+    "Dahshur",
+    "Middle Kingdom jewelry",
+    "Egyptian archers"
+   ]
+  },
+  "s04": {
+   "kicker": "No. 4",
+   "title": "The Owl at the Door",
+   "place": "Oaxaca, Mexico",
+   "chapter": "4. The owl at the door",
+   "fallback": [
+    "Monte Albán",
+    "Zapotec",
+    "Oaxaca"
+   ]
+  },
+  "s03": {
+   "kicker": "No. 3",
+   "title": "The Stone in Front of the House",
+   "place": "Behbeit el-Hagar, Egypt",
+   "chapter": "3. The stone in front of the house",
+   "fallback": [
+    "Ramesses II statue",
+    "Nile Delta",
+    "Egyptian hieroglyphs granite"
+   ]
+  },
+  "s02": {
+   "kicker": "No. 2",
+   "title": "The Lost City of Alexander",
+   "place": "Southern Iraq",
+   "chapter": "2. The lost city of Alexander",
+   "fallback": [
+    "Alexander the Great",
+    "Tigris river",
+    "Mesopotamian Marshes"
+   ]
+  },
+  "s01": {
+   "kicker": "No. 1",
+   "title": "The Tomb No One Could Rob",
+   "place": "Chan Chan, Peru",
+   "chapter": "1. The tomb no one could rob",
+   "fallback": [
+    "Chan Chan",
+    "Chimú",
+    "Trujillo Peru"
+   ]
+  },
+  "outro": {
+   "chapter": "Sleep well",
+   "fallback": [
+    "Milky Way night sky",
+    "night sky stars"
+   ]
+  }
+ },
+ "lines": [
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/17eeddee-a80b-4f38-b6d5-cf708336c290.mp3",
+   "story": "intro",
+   "q": [
+    "Nile Delta village fields",
+    "Egyptian farmer fields Nile"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/ee4f4c94-6ede-491f-aec5-ab77a3d9a78c.mp3",
+   "story": "intro",
+   "q": [
+    "Ramesses II statue head",
+    "colossal statue Ramesses II Memphis"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/28f05402-8871-4b3c-9978-b50a6d30a4f1.mp3",
+   "story": "intro",
+   "q": [
+    "archaeological excavation trench",
+    "archaeologists excavating"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/aa6ca895-7043-4fc2-929b-02339d5c3f6d.mp3",
+   "story": "intro",
+   "q": [
+    "Baltic Sea cliff erosion",
+    "Roman terracotta toy",
+    "amphorae underwater"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/25cbffa8-2c0e-4190-9057-cfff71189bdb.mp3",
+   "story": "intro",
+   "q": [
+    "Milky Way night sky desert",
+    "night sky stars ruins"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/edfdcc09-4726-4627-a312-db2230d3ad49.mp3",
+   "story": "s10",
+   "q": [
+    "Veneto plain countryside",
+    "Euganean Hills",
+    "Borgo Veneto"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/0d7118cd-6395-4c70-96d0-1f3a5566bb9b.mp3",
+   "story": "s10",
+   "q": [
+    "Veneto farmland",
+    "World War II aerial bomb unexploded"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/10398c60-308b-4e58-abca-a5cebb06fae5.mp3",
+   "story": "s10",
+   "q": [
+    "archaeological excavation stone foundations",
+    "excavation ancient walls Italy"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/da2e64eb-1c61-4896-8ed4-8e6251340baf.mp3",
+   "story": "s10",
+   "q": [
+    "Roman temple foundations",
+    "peripteral temple ruins",
+    "temple podium ruins Italy"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b95b03f3-1454-4fb6-a1da-b7f7abe0ca7a.mp3",
+   "story": "s10",
+   "q": [
+    "Venetic inscription",
+    "Venetic stele Este",
+    "Museo nazionale atestino"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/42a400bb-d7e9-4899-b5e7-6cfc55aec744.mp3",
+   "story": "s10",
+   "q": [
+    "Roman pavement ruins",
+    "Roman stone floor archaeology"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/781b21e0-1a94-4547-857f-ec1dabaf563c.mp3",
+   "story": "s10",
+   "q": [
+    "Adige river",
+    "Adige plain"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/d0bef167-6b9a-4cec-b8ec-b90c06888b62.mp3",
+   "story": "s10",
+   "q": [
+    "ancient sanctuary ruins Italy",
+    "Venetic votive bronze"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/dc6b837e-adec-4c7c-8e32-b8ce19c99916.mp3",
+   "story": "s09",
+   "q": [
+    "Nineveh Mashki Gate",
+    "Nineveh Nergal Gate",
+    "Nineveh ruins"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/7f7e0a0e-bee9-4c02-a237-476cbfc9c1d5.mp3",
+   "story": "s09",
+   "q": [
+    "Mosul Tigris river",
+    "Mosul old city"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3f77f748-493b-4447-bfef-11edf725321f.mp3",
+   "story": "s09",
+   "q": [
+    "Nineveh Adad Gate",
+    "Assyrian stele",
+    "cuneiform inscription stone"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b270cc63-ad26-4eef-b9b7-35cfdf7a459e.mp3",
+   "story": "s09",
+   "q": [
+    "Ashurbanipal relief",
+    "Library of Ashurbanipal tablets",
+    "Ashurbanipal lion hunt"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/fcf1f958-349a-4c89-8b7e-ee855fe0e360.mp3",
+   "story": "s09",
+   "q": [
+    "Nineveh city wall",
+    "Assyrian relief British Museum"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/dcacea4c-93be-42e8-be63-e42703d05898.mp3",
+   "story": "s08",
+   "q": [
+    "Baltic Sea cliff Poland",
+    "Trzęsacz cliff",
+    "West Pomerania coast"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/79040d9b-e004-4923-9026-fa1bef885e21.mp3",
+   "story": "s08",
+   "q": [
+    "Egtved coffin",
+    "oak coffin Bronze Age",
+    "log coffin burial"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/ddad52ca-7878-49d5-a260-13db716d9b89.mp3",
+   "story": "s08",
+   "q": [
+    "Kołobrzeg beach",
+    "Baltic Sea storm Poland"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3c0cab9f-5234-4799-81d0-098fbb360693.mp3",
+   "story": "s08",
+   "q": [
+    "Roman Iron Age fibula",
+    "Roman Iron Age jewelry",
+    "amber necklace ancient"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/dfec289e-3f06-4806-a92f-412fef579633.mp3",
+   "story": "s08",
+   "q": [
+    "radiocarbon dating",
+    "archaeology museum skeleton"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/5e9ded9a-c0ad-4545-a1bd-5d345e1b9317.mp3",
+   "story": "s08",
+   "q": [
+    "dendrochronology",
+    "tree rings oak cross section"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/0726702a-98a4-41f9-9ba1-10d88479505c.mp3",
+   "story": "s08",
+   "q": [
+    "oak tree rings",
+    "oak forest Poland"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b635aef3-d8c9-426d-81a0-5d6230cf9f12.mp3",
+   "story": "s08",
+   "q": [
+    "freshwater fish",
+    "lake Pomerania"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b9225872-7711-49da-8d66-2e33607bebdf.mp3",
+   "story": "s08",
+   "q": [
+    "Baltic Sea sunset",
+    "Baltic Sea Poland dusk"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/47b81e66-3dd2-46c9-a782-dc44a7e2a7c3.mp3",
+   "story": "s07",
+   "q": [
+    "Kekova",
+    "Kekova island",
+    "Kekova sunken city"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/6e096ee2-92a3-42ba-aa3e-ce7e3fc63d9d.mp3",
+   "story": "s07",
+   "q": [
+    "underwater archaeology shipwreck",
+    "Uluburun shipwreck"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/bbf65bd3-0a50-4008-952d-122b74f0ee6a.mp3",
+   "story": "s07",
+   "q": [
+    "amphorae seabed",
+    "ancient storage jars",
+    "stone anchor ancient"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/d3f358f6-5439-4038-8413-fb7642de5c56.mp3",
+   "story": "s07",
+   "q": [
+    "Giza pyramids",
+    "Great Pyramid of Giza"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/cfb5e4db-ebe8-474e-896b-cf2a52077e7f.mp3",
+   "story": "s07",
+   "q": [
+    "Bronze Age ship model",
+    "Levant pottery jar Bronze Age"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/39f19742-4204-4755-9658-f44469655f47.mp3",
+   "story": "s07",
+   "q": [
+    "amphora museum",
+    "ancient olive oil jar"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/5d6f43cb-f77f-4832-bbf5-706b2fa1f41e.mp3",
+   "story": "s07",
+   "q": [
+    "Lycian coast sea sunset",
+    "Mediterranean Turkey calm sea"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b75d81da-7653-4fca-9663-0aff84f60158.mp3",
+   "story": "s06",
+   "q": [
+    "Constanța Black Sea",
+    "Tomis Constanța",
+    "Roman Edifice with mosaic Constanța"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/76412c07-4d40-4a27-ac4e-804f5bb31bfd.mp3",
+   "story": "s06",
+   "q": [
+    "Roman sarcophagus",
+    "child sarcophagus Roman"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/4b9cbc7b-3a78-4d67-ad7a-b81a64874b7e.mp3",
+   "story": "s06",
+   "q": [
+    "Roman child burial",
+    "Roman funerary relief child"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/5f14d2b8-fdb3-4e03-a8fb-ad05403fb901.mp3",
+   "story": "s06",
+   "q": [
+    "Roman bulla",
+    "gold bulla amulet",
+    "Roman coin"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/98c36db4-7e6c-49a7-86a9-0de89a1d42ad.mp3",
+   "story": "s06",
+   "q": [
+    "Roman toy terracotta",
+    "ancient toy horse wheels"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b52d0c0f-9f10-4cfe-8798-323c47d8668e.mp3",
+   "story": "s06",
+   "q": [
+    "terracotta rattle ancient",
+    "rooster terracotta ancient"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3c97f2e1-5b5c-4a3a-9749-6786246f05df.mp3",
+   "story": "s06",
+   "q": [
+    "Roman child portrait",
+    "Roman funerary stele child"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/105bfff8-1bdb-49e3-bce0-ad807de0c39a.mp3",
+   "story": "s06",
+   "q": [
+    "Black Sea dawn",
+    "Constanța sea"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/9817da69-51ac-4f6f-a3d1-ac63b2fefa1c.mp3",
+   "story": "s05",
+   "q": [
+    "Dahshur pyramid",
+    "Black Pyramid Dahshur",
+    "Amenemhat III"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/a7b66dd2-1d38-4783-b938-36933d2af8d6.mp3",
+   "story": "s05",
+   "q": [
+    "Dahshur treasure",
+    "Khnumet diadem",
+    "Middle Kingdom Egyptian jewelry"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/f2136fce-5d5f-432c-a37f-a3b409852d01.mp3",
+   "story": "s05",
+   "q": [
+    "ancient Egyptian bow arrows",
+    "Egyptian dagger Middle Kingdom",
+    "Egyptian mace head"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/180a060c-c6b1-4c63-9761-da20374eef87.mp3",
+   "story": "s05",
+   "q": [
+    "Osiris statue",
+    "Egyptian funerary"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/8b57d144-e586-4ff2-b711-4bc657305a41.mp3",
+   "story": "s05",
+   "q": [
+    "Egyptian Museum Cairo",
+    "museum storage archaeology"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/c5dc105f-37e4-419c-af33-40b6d4195e80.mp3",
+   "story": "s05",
+   "q": [
+    "X-ray mummy",
+    "mummy CT scan"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/f0c02ffe-7fbd-4744-b3cc-775fd9ad3c86.mp3",
+   "story": "s05",
+   "q": [
+    "Mesehti soldiers model",
+    "ancient Egyptian archer"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/219e93c2-23af-484f-8710-803a2f683bbd.mp3",
+   "story": "s05",
+   "q": [
+    "archaeology lab bones",
+    "skeleton archaeology"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3df35484-6d4e-4011-a9f1-1ad02cddebef.mp3",
+   "story": "s05",
+   "q": [
+    "Egyptian archers relief",
+    "Nubian archers model"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/48f15e25-a61f-407c-99df-72167b2e9bc3.mp3",
+   "story": "s05",
+   "q": [
+    "Dahshur desert",
+    "Bent Pyramid"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/6527ce5e-e904-4366-9ba5-d219d31c7f1b.mp3",
+   "story": "s04",
+   "q": [
+    "Monte Albán",
+    "Oaxaca valley",
+    "Zapotec"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/871ac99e-851c-4ff9-bb33-bd00a93b6e48.mp3",
+   "story": "s04",
+   "q": [
+    "Monte Albán tomb",
+    "Oaxaca landscape",
+    "Huitzo"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/a95f9795-a473-4222-be68-eb13ca5e187a.mp3",
+   "story": "s04",
+   "q": [
+    "owl sculpture Mesoamerican",
+    "Zapotec owl"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/c7d0225e-3acf-46d4-aac2-8aac8238a831.mp3",
+   "story": "s04",
+   "q": [
+    "Zapotec urn",
+    "Zapotec funerary urn",
+    "Zapotec sculpture"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/81162098-a9dd-4060-a285-b8d604a1b669.mp3",
+   "story": "s04",
+   "q": [
+    "Zapotec glyphs",
+    "Monte Albán stela",
+    "Mesoamerican calendar glyph"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/1dd7d788-61db-4bb0-9f65-93fd96a01837.mp3",
+   "story": "s04",
+   "q": [
+    "Monte Albán tomb mural",
+    "Mesoamerican mural",
+    "Zapotec tomb painting"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/98f00883-dfa4-4595-910c-4edb2f2fce56.mp3",
+   "story": "s04",
+   "q": [
+    "copal incense",
+    "Mitla"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/ce876714-447b-4cad-9abe-1c2b8f7969dd.mp3",
+   "story": "s04",
+   "q": [
+    "Monte Albán sunset",
+    "Monte Albán"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/4b29b123-c4d4-4667-8cd2-a6925c3e9ba7.mp3",
+   "story": "s03",
+   "q": [
+    "Nile Delta fields",
+    "Gharbia Egypt"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/45893b76-d027-4d69-b686-a12aa3f8a0f7.mp3",
+   "story": "s03",
+   "q": [
+    "hieroglyphic inscription granite",
+    "Egyptian hieroglyphs stone block"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/d72eb89b-e867-4202-96a1-d133db309ef1.mp3",
+   "story": "s03",
+   "q": [
+    "colossal statue excavation Egypt",
+    "Ramesses II colossus"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/76c50bd1-b4af-43ea-8705-2f7dae15dc02.mp3",
+   "story": "s03",
+   "q": [
+    "Ramesses II head",
+    "nemes statue"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/a4ca3eef-3b8b-4c85-9b90-dc9c2f779e0d.mp3",
+   "story": "s03",
+   "q": [
+    "Ramesses II",
+    "Abu Simbel"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b89ad845-1432-4f0d-93e2-cc3aa8e00f7c.mp3",
+   "story": "s03",
+   "q": [
+    "Ramesses II cartouche",
+    "pink granite hieroglyphs"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/cad4c473-6a47-47fe-b36a-11eede080906.mp3",
+   "story": "s03",
+   "q": [
+    "Ramesses II colossus Memphis",
+    "Ramesses II statue Luxor"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3abf98d6-e5d3-453b-aa9f-398d57d1dcde.mp3",
+   "story": "s03",
+   "q": [
+    "Ramesses II statue face",
+    "Egyptian village Nile Delta"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/cba8e420-b5ac-43cd-b219-e579a497dcd7.mp3",
+   "story": "s03",
+   "q": [
+    "Nile Delta sunset",
+    "Nile sunset"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/7e9b64b1-2b88-4658-b6c0-26010254544a.mp3",
+   "story": "s02",
+   "q": [
+    "Alexander the Great mosaic",
+    "Alexander the Great bust"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/1eb14bf8-8473-4822-b486-886e58165b40.mp3",
+   "story": "s02",
+   "q": [
+    "Shatt al-Arab",
+    "Tigris river Iraq"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3b85d993-79ce-4aa8-b79a-df4fbf81b123.mp3",
+   "story": "s02",
+   "q": [
+    "Characene coin",
+    "Palmyra ruins",
+    "Pliny the Elder"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/90f7a537-159e-40d4-9550-6c1097843695.mp3",
+   "story": "s02",
+   "q": [
+    "Mesopotamian Marshes",
+    "southern Iraq desert"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/c385b45b-cd97-4e44-8065-c48623e5fce1.mp3",
+   "story": "s02",
+   "q": [
+    "Iran–Iraq War",
+    "Basra"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/020b9ee9-e052-4c30-95a9-aa8e2292725e.mp3",
+   "story": "s02",
+   "q": [
+    "archaeological site aerial Iraq",
+    "earthen rampart ruins"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/fc71546e-8af3-4421-bf85-be198e92f6cc.mp3",
+   "story": "s02",
+   "q": [
+    "Alexandria ancient city plan",
+    "ancient Alexandria"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/8c5fdaab-b3e7-415d-823b-4442ef98d9fb.mp3",
+   "story": "s02",
+   "q": [
+    "Tigris river sunset",
+    "southern Iraq sunset"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/73822177-0c1c-43fd-8602-8b8391887b66.mp3",
+   "story": "s01",
+   "q": [
+    "Chan Chan",
+    "Chan Chan Trujillo"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/ed0c4a7a-436c-4306-ba83-54909c28645d.mp3",
+   "story": "s01",
+   "q": [
+    "Chimú gold",
+    "Chimú tumi",
+    "Chimú ceramics"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/da226db3-09b1-4460-a63e-9d6c919aaa3f.mp3",
+   "story": "s01",
+   "q": [
+    "Chan Chan walls",
+    "Chan Chan Tschudi"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/f0dd3807-3f7a-4d5c-add5-68c3de185c81.mp3",
+   "story": "s01",
+   "q": [
+    "Chan Chan friezes",
+    "Chan Chan adobe"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/351907e5-3ee4-4a2e-8af5-37ebe81226ee.mp3",
+   "story": "s01",
+   "q": [
+    "Chimú textile",
+    "Chimú burial"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/dc37803d-a28c-4a50-9757-aa16c484b270.mp3",
+   "story": "s01",
+   "q": [
+    "Chimú ear ornaments",
+    "Chimú gold"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/2bc6fdfe-54ba-44ba-bb38-492414008bc9.mp3",
+   "story": "s01",
+   "q": [
+    "Chan Chan archaeological site",
+    "Chan Chan Peru"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/e794fe0b-da32-40fb-9e7b-dd81885724ba.mp3",
+   "story": "s01",
+   "q": [
+    "Chan Chan aerial",
+    "Chimú"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/9897893f-d01e-4216-9b1d-a7554597d56c.mp3",
+   "story": "s01",
+   "q": [
+    "Trujillo Peru desert coast",
+    "Chan Chan sunset"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/8472ae01-c595-437c-87e2-8527d4070970.mp3",
+   "story": "outro",
+   "q": [
+    "Milky Way night sky",
+    "night sky stars"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/b1438757-fc03-42e0-996f-de48fba4877b.mp3",
+   "story": "outro",
+   "q": [
+    "ancient ruins night",
+    "archaeological excavation sunset"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/6e11efeb-8b1e-41d6-af37-12f9d32a0140.mp3",
+   "story": "outro",
+   "q": [
+    "museum collection drawers",
+    "museum storage"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/1b5ecdc1-077f-49b9-8d4a-d2957d9af7bf.mp3",
+   "story": "outro",
+   "q": [
+    "beach at night stars",
+    "archaeological trench"
+   ]
+  },
+  {
+   "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/77e3459a-866e-4836-ba8a-8b486ccb6949.mp3",
+   "story": "outro",
+   "q": [
+    "starry night sky",
+    "Milky Way"
+   ]
+  }
+ ]
+}

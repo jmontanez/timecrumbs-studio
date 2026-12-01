@@ -1,0 +1,64 @@
+name: Render episode
+
+on:
+  push:
+    paths:
+      - "episodes/**/episode.json"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder, e.g. episodes/2026-discoveries"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Pick episode
+        id: ep
+        env:
+          INPUT_EPISODE: ${{ inputs.episode }}
+        run: |
+          if [ -n "$INPUT_EPISODE" ]; then
+            dir="$INPUT_EPISODE"
+          else
+            dir=$(git diff --name-only HEAD~1 HEAD | grep -E '^episodes/[^/]+/episode\.json$' | head -1 | xargs dirname)
+          fi
+          case "$dir" in episodes/*) ;; *) echo "Bad episode folder: $dir"; exit 1;; esac
+          echo "dir=$dir" >> "$GITHUB_OUTPUT"
+
+      - name: Render
+        env:
+          EP_DIR: ${{ steps.ep.outputs.dir }}
+        run: python3 scripts/render.py "$EP_DIR"
+
+      - name: Publish as a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EP_DIR: ${{ steps.ep.outputs.dir }}
+          RUN_NO: ${{ github.run_number }}
+        run: |
+          slug=$(basename "$EP_DIR")
+          tag="$slug-r$RUN_NO"
+          gh release create "$tag" \
+            "$EP_DIR/build/final.mp4" "$EP_DIR"/build/contact_*.jpg \
+            "$EP_DIR/build/credits.txt" "$EP_DIR/build/chapters.txt" \
+            --target "$GITHUB_SHA" --title "$slug (render $RUN_NO)" \
+            --notes-file "$EP_DIR/build/chapters.txt"
