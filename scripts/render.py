@@ -176,66 +176,79 @@ def pick(n, queries):
     return chosen
 
 
-shots = []  # dicts: line, frames, pic
-prev_pic = None
+def narrow(p):
+    return p["w"] / p["h"] < 1.3
+
+
+def pick_narrow(k, queries):
+    out = []
+    for q in queries:
+        for c in candidates(q):
+            if (c["title"] in used or not narrow(c)
+                    or any(x["title"] == c["title"] for x in out)):
+                continue
+            out.append(c)
+            used.add(c["title"])
+            if len(out) >= k:
+                return out
+    return out
+
+
+shots = []  # dicts: line, story, frames, pics (1-3 pictures shown side by side)
+prev = None
 for i, ln in enumerate(lines):
     n = max(1, round(line_dur[i] / SHOT))
     st = stories[ln["story"]]
+    qs = ln.get("q", [])
+    fb = st.get("fallback", []) + CFG.get("fallback", [])
     pics = []
     for title in ln.get("files", []):  # hand-picked overrides
         pics += [c for c in candidates(f'"{title.replace("File:", "")}"')
                  if c["title"] == title][:1]
-    pics += pick(n - len(pics), ln.get("q", []))
+    pics += pick(n - len(pics), qs)
     if len(pics) < n:
-        pics += pick(n - len(pics), st.get("fallback", []) + CFG.get("fallback", []))
-    if not pics:
-        pics = [prev_pic]
+        pics += pick(n - len(pics), fb)
     for p in pics:
         used.add(p["title"])
-    # split this line's frames across its pictures
-    k = len(pics)
+    groups = []
+    for p in pics:
+        if narrow(p):  # fill the frame: put 2-3 tall pictures side by side
+            k = 3 if p["w"] / p["h"] < 0.8 else 2
+            extra = pick_narrow(k - 1, qs + fb)
+            groups.append([p] + extra)
+        else:
+            groups.append([p])
+    if not groups:
+        groups = [prev]
+    k = len(groups)
     base = line_frames[i] // k
-    for j, p in enumerate(pics):
+    for j, g in enumerate(groups):
         f = base + (line_frames[i] - base * k if j == k - 1 else 0)
-        shots.append({"line": i, "story": ln["story"], "frames": f, "pic": p})
-    prev_pic = pics[-1]
-    print(f"line {i:3d} {line_dur[i]:5.1f}s -> {k} picture(s)", flush=True)
+        shots.append({"line": i, "story": ln["story"], "frames": f, "pics": g})
+    prev = groups[-1]
+    print(f"line {i:3d} {line_dur[i]:5.1f}s -> {k} shot(s), "
+          f"{sum(len(g) for g in groups)} picture(s)", flush=True)
 
 pics = {}
-for s in shots:
-    pics[s["pic"]["title"]] = s["pic"]
-print("Distinct pictures:", len(pics), flush=True)
+for s_ in shots:
+    for p in s_["pics"]:
+        pics[p["title"]] = p
+print("Distinct pictures:", len(pics), "in", len(shots), "shots", flush=True)
 
 
 def safe(name):
     return re.sub(r"[^A-Za-z0-9]+", "_", name)[:80]
 
 
-def prep_still(p):
-    raw = f"{OUT}/img/{safe(p['title'])}"
-    still = f"{OUT}/still/{safe(p['title'])}.jpg"
-    if os.path.exists(still):
-        return
-    fetch(p["url"], raw)
-    aspect = p["w"] / p["h"]
-    big = "3840:2160"
-    if 1.55 <= aspect <= 2.0:
-        vf = (f"scale={big}:force_original_aspect_ratio=increase,crop=3840:2160,"
-              "eq=brightness=-0.04:saturation=0.9")
-        run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-vf", vf,
-             "-frames:v", "1", "-q:v", "2", still])
-    else:  # portrait or square: soft blurred backdrop, full picture on top
-        fc = (f"[0:v]scale={big}:force_original_aspect_ratio=increase,crop=3840:2160,"
-              "boxblur=40:3,eq=brightness=-0.22:saturation=0.7[bg];"
-              f"[0:v]scale={big}:force_original_aspect_ratio=decrease[fg];"
-              "[bg][fg]overlay=(W-w)/2:(H-h)/2,eq=brightness=-0.03:saturation=0.9")
-        run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-filter_complex", fc,
-             "-frames:v", "1", "-q:v", "2", still])
+def raw_path(p):
+    return f"{OUT}/img/{safe(p['title'])}"
 
 
-def _safe_prep(p):
+def fetch_raw(p):
     try:
-        prep_still(p)
+        if not os.path.exists(raw_path(p)):
+            fetch(p["url"], raw_path(p))
+        subprocess.run(["ffprobe", "-v", "error", raw_path(p)], check=True)
         return True
     except Exception as e:  # noqa: BLE001
         print("  picture failed:", p["title"], e, flush=True)
@@ -244,21 +257,78 @@ def _safe_prep(p):
 
 print("Downloading pictures", flush=True)
 with cf.ThreadPoolExecutor(6) as ex:
-    ok = dict(zip(pics.keys(), ex.map(_safe_prep, pics.values())))
-good = [t for t, v in ok.items() if v]
-if not good:
+    ok = dict(zip(pics.keys(), ex.map(fetch_raw, pics.values())))
+if not any(ok.values()):
     sys.exit("No pictures could be downloaded")
-# replace failed pictures with the nearest earlier good one
-last = pics[good[0]]
-for s in shots:
-    if ok.get(s["pic"]["title"]):
-        last = s["pic"]
-    else:
-        s["pic"] = last
-for t_ in good:
-    p = pics[t_]
-    credits.append(f'{p["title"].replace("File:", "")} | {p["artist"] or "unknown"} | '
-                   f'{p["license"]} | {p["page"]}')
+last = None
+for s_ in shots:
+    s_["pics"] = [p for p in s_["pics"] if ok.get(p["title"])]
+    if s_["pics"]:
+        last = s_["pics"]
+for s_ in shots:  # a shot whose pictures all failed reuses its neighbour
+    if not s_["pics"]:
+        s_["pics"] = last
+    last = s_["pics"]
+for t_, v in ok.items():
+    if v:
+        p = pics[t_]
+        credits.append(f'{p["title"].replace("File:", "")} | {p["artist"] or "unknown"} | '
+                       f'{p["license"]} | {p["page"]}')
+
+
+def still_path(group):
+    return f"{OUT}/still/" + safe("_".join(safe(p["title"])[:20] for p in group)) + ".jpg"
+
+
+def prep_still(group):
+    still = still_path(group)
+    if os.path.exists(still):
+        return
+    grade = "eq=brightness=-0.04:saturation=0.9"
+    if len(group) == 1:
+        p = group[0]
+        a = p["w"] / p["h"]
+        if 1.3 <= a <= 2.2:  # landscape: fill the frame
+            vf = f"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,{grade}"
+            run(["ffmpeg", "-y", "-v", "error", "-i", raw_path(p), "-vf", vf,
+                 "-frames:v", "1", "-q:v", "2", still])
+        else:  # lone tall or very wide picture: soft backdrop behind it
+            fc = ("[0:v]scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,"
+                  "boxblur=40:3,eq=brightness=-0.22:saturation=0.7[bg];"
+                  "[0:v]scale=3840:2160:force_original_aspect_ratio=decrease[fg];"
+                  f"[bg][fg]overlay=(W-w)/2:(H-h)/2,{grade}")
+            run(["ffmpeg", "-y", "-v", "error", "-i", raw_path(p), "-filter_complex", fc,
+                 "-frames:v", "1", "-q:v", "2", still])
+        return
+    n = len(group)
+    gap = 16
+    pw = (3840 - gap * (n - 1)) // n
+    args, fc, labs = [], [], []
+    for k, p in enumerate(group):
+        args += ["-i", raw_path(p)]
+        padw = pw + (gap if k < n - 1 else 0)
+        fc.append(f"[{k}:v]scale={pw}:2160:force_original_aspect_ratio=increase,"
+                  f"crop={pw}:2160,pad={padw}:2160:0:0:black,setsar=1[p{k}]")
+        labs.append(f"[p{k}]")
+    fc.append("".join(labs) + f"hstack=inputs={n},scale=3840:2160,setsar=1,{grade}")
+    run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(fc),
+         "-frames:v", "1", "-q:v", "2", still])
+
+
+def _safe_still(idx):
+    try:
+        prep_still(shots[idx]["pics"])
+        return True
+    except Exception as e:  # noqa: BLE001
+        print("  still failed, using first picture alone:", e, flush=True)
+        shots[idx]["pics"] = shots[idx]["pics"][:1]
+        prep_still(shots[idx]["pics"])
+        return True
+
+
+print("Composing", len(shots), "frames", flush=True)
+with cf.ThreadPoolExecutor(os.cpu_count() or 4) as ex:
+    list(ex.map(_safe_still, range(len(shots))))
 
 # ---------------------------------------------------------------- clips
 MOVES = ["in", "out", "pan_r", "in", "pan_l", "out"]
@@ -268,7 +338,7 @@ def render_clip(idx):
     s = shots[idx]
     n = s["frames"] + (round(XF * FPS) if s["xf_tail"] else 0)
     n = max(n, round(XF * FPS) + 2)
-    still = f"{OUT}/still/{safe(s['pic']['title'])}.jpg"
+    still = still_path(s["pics"])
     mv = MOVES[idx % len(MOVES)]
     if mv == "in":
         z, x, y = f"1.0+0.10*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
@@ -339,7 +409,8 @@ def render_group(gi):
     fc.append(f"[{prev}]" + ",".join(post) + ",format=yuv420p[v]")
     out = f"{OUT}/group/{gi:02d}.mp4"
     run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(fc),
-         "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         "-map", "[v]", "-c:v", "libx264", "-preset", "medium", "-b:v", "2200k",
+         "-maxrate", "2800k", "-bufsize", "5600k", "-g", "125", "-keyint_min", "50",
          "-r", str(FPS), "-pix_fmt", "yuv420p", out])
     return out
 
