@@ -1,0 +1,39 @@
+name: Thumbnail options
+
+on:
+  push:
+    paths:
+      - "episodes/**/thumbnail.trigger"
+
+permissions:
+  contents: write
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Install ffmpeg and fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-roboto fonts-dejavu-core
+      - name: Pick episode
+        id: ep
+        run: |
+          dir=$(git diff --name-only HEAD~1 HEAD | grep -E '^episodes/[^/]+/thumbnail\.trigger$' | head -1 | xargs dirname)
+          case "$dir" in episodes/*) ;; *) echo "Bad folder: $dir"; exit 1;; esac
+          echo "dir=$dir" >> "$GITHUB_OUTPUT"
+      - name: Make options
+        env:
+          EP_DIR: ${{ steps.ep.outputs.dir }}
+        run: python3 scripts/thumbnail.py "$EP_DIR"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EP_DIR: ${{ steps.ep.outputs.dir }}
+          RUN_NO: ${{ github.run_number }}
+        run: |
+          tag="$(basename "$EP_DIR")-thumbs-$RUN_NO"
+          gh release create "$tag" "$EP_DIR"/thumbs/thumb_*.jpg "$EP_DIR/thumbs/credits.txt" \
+            --target "$GITHUB_SHA" --title "$tag" --notes "Thumbnail options" --prerelease

@@ -1,0 +1,11 @@
+{
+ "line1": "A ROCK IN HIS YARD?",
+ "line2": "A 28-FOOT PHARAOH",
+ "queries": [
+  "Ramesses II colossal head",
+  "Ramesses II statue head granite",
+  "Ramesses II colossus Memphis"
+ ],
+ "per_query": 2,
+ "max": 6
+}

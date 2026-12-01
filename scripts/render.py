@@ -385,17 +385,19 @@ def render_group(gi):
         fc.append(f"[{prev}][{k}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[{lab}]")
         prev = lab
     total = sum(shots[i]["frames"] for i in idxs) / FPS
-    post = [f"fade=t=in:st=0:d=1.2",
-            f"fade=t=out:st={max(total - 1.2, 0):.3f}:d=1.2"]
+    first = gi == 0  # the very first frame must already say what the video is about
+    post = ([] if first else ["fade=t=in:st=0:d=1.2"]) + [
+        f"fade=t=out:st={max(total - 1.2, 0):.3f}:d=1.2"]
     if st.get("kicker") or st.get("title"):
         tdir = f"{OUT}/txt"
         for key in ("kicker", "title", "place"):
             with open(f"{tdir}/{gi}_{key}.txt", "w") as f:
                 f.write(st.get(key, ""))
-        alpha = "'if(lt(t,1),0,if(lt(t,2),t-1,if(lt(t,6.5),1,if(lt(t,7.5),7.5-t,0))))'"
+        alpha = ("'if(lt(t,6.5),1,if(lt(t,7.5),7.5-t,0))'" if first else
+                 "'if(lt(t,1),0,if(lt(t,2),t-1,if(lt(t,6.5),1,if(lt(t,7.5),7.5-t,0))))'")
         post += [
             "drawbox=x=0:y=ih*0.32:w=iw:h=ih*0.31:color=black@0.35:t=fill:"
-            "enable='between(t,1.2,7.3)'",
+            f"enable='between(t,{0 if first else 1.2},7.3)'",
             f"drawtext=fontfile={FONT_SANS}:textfile={tdir}/{gi}_kicker.txt:"
             f"fontcolor=0xE8D9B5:fontsize=40:x=(w-text_w)/2:y=h*0.36:alpha={alpha}:"
             "shadowcolor=black@0.7:shadowx=2:shadowy=2",
