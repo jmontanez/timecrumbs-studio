@@ -157,7 +157,9 @@ search_cache = {}
 
 def candidates(q):
     if q not in search_cache:
-        search_cache[q] = commons(q)
+        ban = set(CFG.get("ban", []))
+        search_cache[q] = [c for c in commons(q)
+                           if c["title"].replace("File:", "") not in ban]
         time.sleep(0.3)
     return search_cache[q]
 

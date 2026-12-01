@@ -125,9 +125,9 @@
    "place": "Chan Chan, Peru",
    "chapter": "1. The tomb no one could rob",
    "fallback": [
-    "Chan Chan",
-    "Chimú",
-    "Trujillo Peru"
+    "Chan Chan Peru",
+    "Chimú culture",
+    "Huanchaco Peru"
    ]
   },
   "outro": {
@@ -193,16 +193,16 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/0d7118cd-6395-4c70-96d0-1f3a5566bb9b.mp3",
    "story": "s10",
    "q": [
-    "Veneto farmland",
-    "World War II aerial bomb unexploded"
+    "Colli Euganei vineyards",
+    "Po Valley fields Italy"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/10398c60-308b-4e58-abca-a5cebb06fae5.mp3",
    "story": "s10",
    "q": [
-    "archaeological excavation stone foundations",
-    "excavation ancient walls Italy"
+    "scavi archeologici Veneto",
+    "Roman excavation Italy"
    ]
   },
   {
@@ -329,8 +329,8 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/dfec289e-3f06-4806-a92f-412fef579633.mp3",
    "story": "s08",
    "q": [
-    "radiocarbon dating",
-    "archaeology museum skeleton"
+    "Egtved girl",
+    "Bronze Age burial museum Denmark"
    ]
   },
   {
@@ -403,16 +403,16 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/cfb5e4db-ebe8-474e-896b-cf2a52077e7f.mp3",
    "story": "s07",
    "q": [
-    "Bronze Age ship model",
-    "Levant pottery jar Bronze Age"
+    "Uluburun shipwreck replica",
+    "Bronze Age ship"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/39f19742-4204-4755-9658-f44469655f47.mp3",
    "story": "s07",
    "q": [
-    "amphora museum",
-    "ancient olive oil jar"
+    "amphorae Bodrum Museum",
+    "ancient amphorae"
    ]
   },
   {
@@ -436,25 +436,24 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/76412c07-4d40-4a27-ac4e-804f5bb31bfd.mp3",
    "story": "s06",
    "q": [
-    "Roman sarcophagus",
-    "child sarcophagus Roman"
+    "Roman sarcophagus child",
+    "Roman sarcophagus museum"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/4b9cbc7b-3a78-4d67-ad7a-b81a64874b7e.mp3",
    "story": "s06",
    "q": [
-    "Roman child burial",
-    "Roman funerary relief child"
+    "Roman funerary relief child",
+    "Roman child stele"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/5f14d2b8-fdb3-4e03-a8fb-ad05403fb901.mp3",
    "story": "s06",
    "q": [
-    "Roman bulla",
-    "gold bulla amulet",
-    "Roman coin"
+    "bulla (amulet)",
+    "Etruscan gold bulla"
    ]
   },
   {
@@ -477,7 +476,7 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/3c97f2e1-5b5c-4a3a-9749-6786246f05df.mp3",
    "story": "s06",
    "q": [
-    "Roman child portrait",
+    "Roman child bust",
     "Roman funerary stele child"
    ]
   },
@@ -552,8 +551,8 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/219e93c2-23af-484f-8710-803a2f683bbd.mp3",
    "story": "s05",
    "q": [
-    "archaeology lab bones",
-    "skeleton archaeology"
+    "Egyptian Museum mummy",
+    "Middle Kingdom mummy"
    ]
   },
   {
@@ -620,8 +619,7 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/1dd7d788-61db-4bb0-9f65-93fd96a01837.mp3",
    "story": "s04",
    "q": [
-    "Monte Albán tomb mural",
-    "Mesoamerican mural",
+    "Monte Albán tomb 105",
     "Zapotec tomb painting"
    ]
   },
@@ -750,8 +748,8 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/c385b45b-cd97-4e44-8065-c48623e5fce1.mp3",
    "story": "s02",
    "q": [
-    "Iran–Iraq War",
-    "Basra"
+    "Iraq war 1980s soldiers",
+    "Basra 1980s"
    ]
   },
   {
@@ -766,8 +764,8 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/fc71546e-8af3-4421-bf85-be198e92f6cc.mp3",
    "story": "s02",
    "q": [
-    "Alexandria ancient city plan",
-    "ancient Alexandria"
+    "Pharos of Alexandria",
+    "ancient Alexandria reconstruction"
    ]
   },
   {
@@ -782,56 +780,58 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/73822177-0c1c-43fd-8602-8b8391887b66.mp3",
    "story": "s01",
    "q": [
-    "Chan Chan",
-    "Chan Chan Trujillo"
+    "Chan Chan Peru",
+    "Chan Chan archaeological zone"
+   ],
+   "files": [
+    "File:Chan Chan 02.jpg"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/ed0c4a7a-436c-4306-ba83-54909c28645d.mp3",
    "story": "s01",
    "q": [
-    "Chimú gold",
-    "Chimú tumi",
-    "Chimú ceramics"
+    "Chimú gold Larco",
+    "Chimú culture gold"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/da226db3-09b1-4460-a63e-9d6c919aaa3f.mp3",
    "story": "s01",
    "q": [
-    "Chan Chan walls",
-    "Chan Chan Tschudi"
+    "Chan Chan Peru adobe walls",
+    "Chan Chan Tschudi complex"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/f0dd3807-3f7a-4d5c-add5-68c3de185c81.mp3",
    "story": "s01",
    "q": [
-    "Chan Chan friezes",
-    "Chan Chan adobe"
+    "Chan Chan reliefs",
+    "Chan Chan Peru friezes"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/351907e5-3ee4-4a2e-8af5-37ebe81226ee.mp3",
    "story": "s01",
    "q": [
-    "Chimú textile",
-    "Chimú burial"
+    "Chimú mantle",
+    "Chimú culture textile"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/dc37803d-a28c-4a50-9757-aa16c484b270.mp3",
    "story": "s01",
    "q": [
-    "Chimú ear ornaments",
-    "Chimú gold"
+    "Chimú culture ear spool",
+    "Chimú culture gold"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/2bc6fdfe-54ba-44ba-bb38-492414008bc9.mp3",
    "story": "s01",
    "q": [
-    "Chan Chan archaeological site",
+    "Chan Chan Archaeological Zone",
     "Chan Chan Peru"
    ]
   },
@@ -839,16 +839,16 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/e794fe0b-da32-40fb-9e7b-dd81885724ba.mp3",
    "story": "s01",
    "q": [
-    "Chan Chan aerial",
-    "Chimú"
+    "Chan Chan Peru aerial",
+    "Chan Chan Peru"
    ]
   },
   {
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/9897893f-d01e-4216-9b1d-a7554597d56c.mp3",
    "story": "s01",
    "q": [
-    "Trujillo Peru desert coast",
-    "Chan Chan sunset"
+    "Huanchaco Peru coast",
+    "Trujillo Peru desert"
    ]
   },
   {
@@ -871,8 +871,8 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/6e11efeb-8b1e-41d6-af37-12f9d32a0140.mp3",
    "story": "outro",
    "q": [
-    "museum collection drawers",
-    "museum storage"
+    "archaeology museum gallery",
+    "Penn Museum gallery"
    ]
   },
   {
@@ -887,9 +887,42 @@
    "audio": "https://assets.vidiq.com/voiceovers/7dc73aee-bb2e-4119-a4c7-830596c1c994/77e3459a-866e-4836-ba8a-8b486ccb6949.mp3",
    "story": "outro",
    "q": [
-    "starry night sky",
-    "Milky Way"
+    "Milky Way over desert",
+    "starry sky ruins"
    ]
   }
+ ],
+ "ban": [
+  "A house along the GR 16 between farmland and the forests of Parc naturel Ardenne méridionale (DSCF4892).jpg",
+  "Harvesting Sugarcane Doddagowdana Koppalu Aug24 A7CR 02231.jpg",
+  "Original foundations of the Palace of Grand Dukes of Lithuania, Vlinius.jpg",
+  "Carbon Dating document.JPG",
+  "Chronosphere Laboratory of Radiocarbon Dating P3097636.jpg",
+  "Giza Pyramids during \"Forever is Now\" exhibition.jpg",
+  "EAA YALIKAVAKPALMARINA.jpg",
+  "Constanța Kohlefrachter.JPG",
+  "Missionaries of the Child Jesus tombMissionaries of the Child Jesus tomb 02.jpg",
+  "Pair of Child's Slippers MET 62359.jpg",
+  "Roman Theatre - ruin of Bulla Regia.jpg",
+  "Theatre Bulla Regia.JPG",
+  "Scene from The Adorable Outcast 02.jpg",
+  "50 000 ca. Objekte zeigt das Große Ägyptische Museum. 10.jpg",
+  "Printing the past- 3-D archaeology and the first Americans (32581836784).jpg",
+  "Printing the past- 3-D archaeology and the first Americans (32581837604).jpg",
+  "Group of visitors at Monte Alban 1976.jpg",
+  "Tepantitla mural, Ballplayer B Cropped.jpg",
+  "ISS035-E-007148 Nile - Sinai - Dead Sea - Wide Angle View.jpg",
+  "2019-03-27 Marshes Iraq Suq al-shuyukh pollution.jpg",
+  "Nineveh. Troy - reduced from Dr. Schliemann's plan. Carthage. Alexandria. Constantinople. Stanford's Geographical Estabt. London. (IA dr nineveh-troy-reduced-from-dr-schliemanns-plan-carthage-alexandria-c-13007099).jpg",
+  "1855 Spruneri Map of North Africa in Ancient Times ( Carthage, Numidia, Alexandria ) - Geographicus - AfricaNorth-spruneri-1855.jpg",
+  "Carved wooden bench furniture and crafts at Heuan Chan heritage house in Luang Prabang Laos.jpg",
+  "Craftmen at work, bamboo basket weaving and textile mobile sculptures, in Heuan Chan heritage house, Luang Prabang, Laos.jpg",
+  "Chan She Shu Yuen Temple. Frieze 5. 2019-12-07 15-38-48.jpg",
+  "Chimú - Erotic Couple - Walters 20091314 - Three Quarter.jpg",
+  "Chan-su-ho Garden.jpg",
+  "1795 D'Anville Wall Map of South America - Geographicus - SouthAmerica-laruiewhittle-1794.jpg",
+  "Naturalis Biodiversity Center - Museum - Collection tower 05 - Additional inscriptions drawers Palearctic Coleoptera Carabidae.jpg",
+  "Van Gogh - Starry Night - Google Art Project.jpg",
+  "Iran Iraq War Start Attack on Tehran Airport-1980-09-22.jpg"
  ]
 }
